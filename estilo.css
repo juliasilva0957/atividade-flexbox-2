@@ -76,3 +76,9 @@ h1 {
     display: flex;
     justify-content: space-evenly ;
 }
+
+.containerexercicioB{
+    display: flex;
+    justify-content: space-evenly ;
+    flex-direction: column-reverse;
+}
